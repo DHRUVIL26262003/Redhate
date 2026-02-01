@@ -1,0 +1,33 @@
+# Dependencies
+**/node_modules
+**/.venv
+**/venv
+**/env
+
+# Python
+**/__pycache__
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+**/*.pyc
+**/*.pyo
+
+# Build / output
+**/dist
+**/.vite
+**/*.log
+
+# Secrets and local env (keep .env.example)
+.env
+.env.local
+*.pem
+
+# IDE / OS
+.git
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+
+# Docker (optional – uncomment if you don't want to track local data)
+# postgres_data

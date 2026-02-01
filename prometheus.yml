@@ -1,0 +1,8 @@
+# Prometheus scrape config for BAS backend metrics.
+# Scrapes GET /metrics (no RBAC).
+scrape_configs:
+  - job_name: bas-backend
+    static_configs:
+      - targets: ["backend:8000"]
+    metrics_path: /metrics
+    scrape_interval: 15s
